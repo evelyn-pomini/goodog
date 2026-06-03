@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Good Dog</title>
+    <link rel="icon" href="../imagens/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./pop.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <a href="../home/index.html">
+                <img src="../imagens/logo.png" alt="" height="100%" />
+            </a>
+            <div class="busca">
+                <input type="text" id="campo-busca" name="busca" placeholder="Busca por produtos, serviços e mais">
+                <img src="../imagens/search.svg" width="100%" />
+            </div>
+            <a href="../carrinho/index.html" class="carrinho">
+                <img src="../imagens/shopping_bag.svg" alt="" height="100%" />
+            </a>
+        </div>
+        <button class="menu" onclick="abre_fecha_menu()">
+            <img src="../imagens/menu.svg" alt="" width="100%" />
+        </button>
+        <nav>
+            <a href="../servicos/index.html">Serviços</a>
+            <a href="../produtos/index.html">Produtos</a>
+            <a href="../home/index.html#conheca">Nos Conheça</a>
+            <a href="../home/index.html#localizacao">Localização</a>
+        </nav>
+        <nav class="menu_mobile">
+            <a href="../servicos/index.html" onclick="abre_fecha_menu()">Serviços</a>
+            <a href="../produtos/index.html" onclick="abre_fecha_menu()">Produtos</a>
+            <a href="../carrinho/index.html" onclick="abre_fecha_menu()">Carrinho</a>
+            <a href="../home/index.html#conheca" onclick="abre_fecha_menu()">Nos Conheça</a>
+            <a href="../home/index.html#localizacao" onclick="abre_fecha_menu()">Localização</a>
+        </nav>
+    </header>
+    <div class="site">
+        <div class="banner">
+            <img src="./imagens/banner_compra.png" alt="" width="100%" />
+        </div>
+        <section class="secao secao_mais_vendidos">
+            <div class="cabecalho">
+                <h2>Produtos</h2>
+                <hr>
+            </div>
+            <div class="conteudo_sessao">
+                <div class="vitrine_produtos">
+                    <article class="card_produto">
+                        <img src="./imagens/racao_cachorro.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Ração Pedigree Nutrição Essencial lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 110,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/areia_gatos.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Areia Pipicat Multi-Cat lorem lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 35,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/racao_gatos.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Ração Golden Special Gatos lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 70,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/racao_cachorro.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Ração Pedigree Nutrição Essencial lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 110,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/areia_gatos.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Areia Pipicat Multi-Cat lorem lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 35,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/racao_gatos.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Ração Golden Special Gatos lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 70,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/racao_cachorro.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Ração Pedigree Nutrição Essencial lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 110,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/areia_gatos.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Areia Pipicat Multi-Cat lorem lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 35,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/racao_gatos.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Ração Golden Special Gatos lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 70,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/racao_cachorro.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Ração Pedigree Nutrição Essencial lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 110,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/areia_gatos.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Areia Pipicat Multi-Cat lorem lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 35,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                    <article class="card_produto">
+                        <img src="./imagens/racao_gatos.png" alt="" width="100%" />
+                        <h3 class="titulo_produto">Ração Golden Special Gatos lorem lorem lorem</h3>
+                        <div class="preco">
+                            <p class="preco_produto">R$ 70,00</p>
+                            <button type="button" class="btn_adicionar" onclick="adiciona_produto()">Adicionar</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer class="rodape_site">
+        <div class="container_rodape">
+            <div class="conteudo_rodape">
+                <div class="coluna_esquerda">
+                    <a href="/">
+                        <img src="../imagens/logo.png" alt="Logo GDOG" class="logo_rodape" width="100%" />
+                    </a>
+                    <p class="texto_endereco">Rua Domingos de Carvalho, 1452 - São Paulo - SP</p>
+                </div>
+                <div class="bloco_info">
+                    <p class="titulo_bloco">Formas de pagamento aceitas</p>
+                    <img src="../imagens/cartoes.png" alt="Cartões" width="100%" />
+                </div>
+                <div class="bloco_info">
+                    <p class="titulo_bloco">Nos siga nas redes sociais</p>
+                    <div class="icones_sociais">
+                        <a href="https://facebook.com.br" target="_blank">
+                            <img src="../imagens/Facebook.png" alt="Facebook" width="100%" />
+                        </a>
+                        <a href="http://instagram.com.br" target="_blank">
+                            <img src="../imagens/Instagram.png" alt="Instagram" width="100%" />
+                        </a>
+                        <a href="https://twitter.com/search?q=%23GOODOG&f=media" target="_blank">
+                            <img src="../imagens/Twitter.png" alt="X (Twitter)" width="100%" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="direitos_autorais">
+                <hr>
+                <p>Copyright© Goodog 2026. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

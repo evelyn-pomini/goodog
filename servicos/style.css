@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Anuphan", "Inter", sans-serif;
+    text-decoration: none;
+}
+
+body {
+    background-color: #DDEDF8;
+    text-align: center;
+}
+
+.site {
+    display: inline-flex;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1240px;
+    margin-top: 140px;
+    flex-direction: column;
+    justify-self: anchor-center;
+}
+
+header {
+    background-color: #1E84CE;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    padding: 10px 20px;
+    gap: 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    text-align: left;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.header a {
+    height: 70px;
+}
+
+.header .busca {
+    width: 100%;
+    position: relative;
+}
+
+.header .busca input {
+    font-size: 16px;
+    width: 75%;
+    padding: 8px 40px 8px 16px;
+    border-radius: 2em;
+    border: none;
+    outline: none;
+}
+
+.header .busca img {
+    position: absolute;
+    top: calc(50% - 15px);
+    width: 30px;
+    left: calc(75% - 40px);
+}
+
+.header .carrinho {
+    height: 30px;
+    cursor: pointer;
+}
+
+header .menu {
+    display: none;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav.menu_mobile {
+    display: none;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 22px;
+    padding: 0 11px;
+}
+
+.secao {
+    margin: 20px;
+    border-radius: 10px;
+    border: 1px solid #DDEDF8;
+    background-color: white;
+    padding: 15px;
+}
+
+.secao .cabecalho h2 {
+    color: #E88C21;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.secao .cabecalho hr {
+    background-color: #1E84CE;
+    border: none;
+    height: 1px;
+}
+
+.conteudo_sessao {
+    padding: 10px;
+}
+
+.banner {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.banner img {
+    height: 100%;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    background-color: #E9F3FA;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.form h3 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #17639B;
+}
+
+.form .campos {
+    display: flex;
+    justify-content: space-between;
+}
+
+.form .campos div {
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+    border-right: 1px solid;
+    padding: 10px;
+    gap: 10px;
+    border-color: #1E84CE !important;
+}
+
+.form .campos div p {
+    font-weight: bold;
+    color: #1E84CE;
+}
+
+.form .campos div input {
+    color: #1E84CE;
+    border: 1px #1E84CE solid;
+    border-radius: 5px;
+    padding: 5px;
+    outline: none;
+}
+
+.form .campos div textarea {
+    color: #1E84CE;
+    border: 1px #1E84CE solid;
+    border-radius: 5px;
+    padding: 5px;
+    outline: none;
+    height: 6em;
+}
+
+.form button {
+    background-color: #1E84CE;
+    border: none;
+    outline: none;
+    color: #FFF;
+    padding: 5px;
+    width: 300px;
+    align-self: center;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.rodape_site {
+    background-color: #1E84CE;
+    padding: 20px;
+    color: #FFF;
+    text-align: left;
+}
+
+.rodape_site .container_rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rodape_site .container_rodape .conteudo_rodape {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.rodape_site .container_rodape .conteudo_rodape .coluna_esquerda {
+    width: 30%;
+}
+
+.rodape_site .container_rodape .conteudo_rodape .coluna_esquerda a {
+    display: block;
+}
+
+.rodape_site .container_rodape .conteudo_rodape .coluna_esquerda a img {
+    width: 150px;
+}
+
+.rodape_site .container_rodape .conteudo_rodape .coluna_esquerda .texto_endereco {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.rodape_site .container_rodape .conteudo_rodape .bloco_info a {}
+
+.rodape_site .container_rodape .conteudo_rodape .bloco_info img {
+    height: 35px;
+    width: auto;
+}
+
+.rodape_site .container_rodape .conteudo_rodape .bloco_info .titulo_bloco {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.rodape_site .container_rodape .direitos_autorais {
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+@media (max-width: 768px) {
+    body {
+        background-color: #FFF;
+    }
+
+    .site {
+        margin-top: 150px;
+    }
+
+    .header .carrinho {
+        display: none;
+    }
+
+    header {}
+
+    header .menu {
+        display: block;
+        width: 40px;
+        padding: 5px;
+        border: none;
+        background-color: transparent;
+        outline: none;
+        cursor: pointer;
+    }
+
+    header nav {
+        display: none;
+    }
+
+    header .menu_mobile {
+        display: none;
+        position: absolute;
+        width: 100%;
+        top: 100%;
+        left: 0;
+        background-color: white;
+        flex-direction: column;
+        gap: 0;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    header .menu_mobile.show {
+        display: flex;
+    }
+
+    header .menu_mobile a {
+        color: #1E84CE;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 22px;
+        padding: 10px;
+        border-bottom: 1px solid;
+        width: 100%;
+    }
+
+    .header .busca input {
+        width: 100%
+    }
+
+    .header .busca img {
+        left: calc(100% - 40px);
+    }
+
+    .secao {
+        margin: 0;
+        border: none;
+    }
+
+    .secao .cabecalho h2 {
+        text-align: center;
+    }
+
+    .secao .cabecalho hr {
+        display: none;
+    }
+
+    .form .campos {
+        flex-direction: column;
+    }
+
+    .form .campos div {
+        width: 100%;
+        border-right: 0;
+        border-bottom: 1px solid;
+        text-align: left;
+    }
+
+    .rodape_site .container_rodape .conteudo_rodape {
+        flex-direction: column;
+    }
+}
